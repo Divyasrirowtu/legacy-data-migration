@@ -7,5 +7,7 @@ __pycache__/
 .coverage
 htmlcov/
 logs/*
+!logs/.gitkeep
 data/*
+!data/.gitkeep
 .vscode/
