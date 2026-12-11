@@ -15,3 +15,4 @@ data/*
 data/*
 !data/.gitkeep
 !data/legacy_records.json
+!data/time_test_records.json
