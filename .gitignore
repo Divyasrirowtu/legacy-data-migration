@@ -11,3 +11,7 @@ logs/*
 data/*
 !data/.gitkeep
 .vscode/
+
+data/*
+!data/.gitkeep
+!data/legacy_records.json

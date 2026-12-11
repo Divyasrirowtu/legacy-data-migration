@@ -1,0 +1,54 @@
+
+[
+  {
+    "id": 101,
+    "customer": {
+      "name": "Rahul",
+      "email": "rahul@example.com",
+      "address": {
+        "city": "Hyderabad",
+        "state": "Telangana"
+      }
+    },
+    "order": {
+      "order_id": "ORD001",
+      "amount": 2500,
+      "status": "completed"
+    },
+    "created_at": "2026-12-01T10:30:00"
+  },
+  {
+    "id": 102,
+    "customer": {
+      "name": "Priya",
+      "email": "priya@example.com",
+      "address": {
+        "city": "Vijayawada",
+        "state": "Andhra Pradesh"
+      }
+    },
+    "order": {
+      "order_id": "ORD002",
+      "amount": 1800,
+      "status": "pending"
+    },
+    "created_at": "2026-12-02T11:45:00"
+  },
+  {
+    "id": 103,
+    "customer": {
+      "name": "Arjun",
+      "email": "arjun@example.com",
+      "address": {
+        "city": "Chennai",
+        "state": "Tamil Nadu"
+      }
+    },
+    "order": {
+      "order_id": "ORD003",
+      "amount": 3200,
+      "status": "completed"
+    },
+    "created_at": "2026-12-03T09:15:00"
+  }
+]
